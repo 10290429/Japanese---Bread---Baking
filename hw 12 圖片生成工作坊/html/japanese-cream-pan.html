@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日式克林姆麵包怎麼做？</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #262525;
+      background: #eeedeb;
+      font: 1rem/1.65 system-ui, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    main { width: min(42rem, calc(100% - 1rem)); margin: 1.5rem auto; }
+    .card {
+      padding: clamp(1rem, 4vw, 2.25rem);
+      border: double 4px #8c8984;
+      background: #fff;
+      box-shadow: 0 .2rem 1.25rem #0001;
+    }
+    .card header { text-align: center; margin-bottom: 1.35rem; }
+    h1, .closing { font-family: "Songti TC", "Noto Serif TC", serif; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.55rem); line-height: 1.3; }
+    .subtitle { margin: .5rem 0 0; }
+    .prep, .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    .panel, .steps li { border: 1px solid #c3c0bb; border-radius: .8rem; padding: .75rem; }
+    .card h2 { margin: 0 0 .4rem; font-size: 1.13rem; }
+    .card h3 { margin: 0 0 .25rem; font-size: 1rem; }
+    .card section p { margin: 0; }
+    .method { margin-top: 1.1rem; }
+    .steps { margin: .5rem 0; padding: 0; list-style: none; }
+    .steps li { padding: .7rem; }
+    .steps p, .prep p, .story p { font-size: .9rem; }
+    .ingredients { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .4rem; margin: .4rem 0; padding: 0; list-style: none; font-size: .875rem; }
+    .story { margin-top: 1rem; border-block: 1px solid #c3c0bb; padding: .75rem 0; }
+    .bread-art { display: block; width: 100%; height: auto; border-radius: .55rem; }
+    .closing { margin: .75rem 0 0; text-align: center; font-weight: 700; }
+    @media (max-width: 34rem) { .prep, .steps { grid-template-columns: 1fr; } }
+    .context { margin-top: 1rem; padding: clamp(1rem, 4vw, 2rem); background: #fff; }
+    .context section { margin-top: 1.75rem; }
+    .context h2 { margin: 0 0 .55rem; font-size: 1.3rem; }
+    .context h3 { margin: 1.15rem 0 .25rem; font-size: 1.05rem; }
+    .context p { margin: 0 0 .75rem; }
+    .context ul { padding-inline-start: 1.4rem; }
+    .context li + li { margin-top: .45rem; }
+    .context figure { margin: 1rem 0; }
+    .context table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+    .context th, .context td { padding: .45rem .35rem; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; }
+    .context th:first-child { width: 26%; }
+    .context td:nth-child(2) { width: 20%; }
+    .context a { color: #344d56; }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- data-card-copy 標示圖卡原文。PNG 插圖方向：日系淡彩繪本。備料畫蛋與牛奶；器具畫小鍋和打蛋器。依序畫煮稠卡士達、揉麵、發酵、分割、半月弧邊剪口、整形後再發酵、刷蛋入爐。底部畫半月手套形整顆麵包和淡黃色卡士達剖面。 -->
+    <article class="card" aria-labelledby="card-title">
+      <header>
+        <h1 id="card-title" data-card-copy="title">日式克林姆麵包怎麼做？</h1>
+        <p class="subtitle" data-card-copy="subtitle">先煮香草卡士達，再包出半月手套形</p>
+      </header>
+      <div class="prep">
+        <section class="panel" aria-labelledby="card-ingredients">
+          <h2 id="card-ingredients" data-card-copy="extra">食材備料｜6 個</h2>
+          <ul class="ingredients" style="grid-template-columns: 1fr">
+            <li data-card-copy="extra">卡士達：蛋黃 2 顆、細砂糖 45 克、玉米澱粉 10 克</li>
+            <li data-card-copy="extra">卡士達：全脂牛奶 180 mL、無鹽奶油 15 克、香草香精 ½ 小匙</li>
+            <li data-card-copy="extra">麵糰：高筋麵粉 110 克、中筋麵粉 40 克、細砂糖 25 克、鹽 3 克、即發乾酵母 3 克</li>
+            <li data-card-copy="extra">麵糰：全脂牛奶 55 克、水 20 克、全蛋液 30 克、無鹽奶油 20 克</li>
+            <li data-card-copy="extra">刷面：剩餘全蛋液、水數滴</li>
+          </ul>
+          <p data-card-copy="extra">打散 1 顆全蛋，取 30 克入麵糰，剩餘蛋液先冷藏。麵糰用奶油先回溫。</p>
+        </section>
+        <section class="panel" aria-labelledby="card-equipment">
+          <h2 id="card-equipment" data-card-copy="extra">器具準備</h2>
+          <p data-card-copy="extra">電子秤、攪拌碗、小鍋、打蛋器、刮刀、淺耐熱容器、保鮮膜與冰袋、擀麵棍、剪刀、烤盤與烘焙紙、刷子、烤箱、防燙手套、冷卻網。</p>
+        </section>
+      </div>
+      <section class="method" aria-labelledby="card-method">
+        <h2 id="card-method" data-card-copy="extra">製程與時間</h2>
+        <ol class="steps" role="list">
+          <li>
+            <h3 data-card-copy="step">01 煮餡冷藏｜冒泡後煮約 1 分鐘</h3>
+            <p data-card-copy="extra">拌蛋黃、糖、澱粉和牛奶，邊煮邊攪至冒泡。離火拌奶油與香草，貼面覆膜、快速降溫後冷藏至能舀成團。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">02 混合揉麵｜約 15–20 分鐘</h3>
+            <p data-card-copy="extra">混合乾料、牛奶、水及 30 克蛋液。揉出薄膜再加奶油，揉至光滑。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">03 基礎發酵｜約 40–60 分鐘</h3>
+            <p data-card-copy="extra">蓋好，在約 30°C 發至接近兩倍大。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">04 分割鬆弛｜15–20 分鐘</h3>
+            <p data-card-copy="extra">排氣後分 6 份，每份約 45–46 克。滾圓蓋好；冷餡分 6 份，每份約 40 克。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">05 包餡剪口｜約 10–15 分鐘</h3>
+            <p data-card-copy="extra">擀成 13–15 公分圓片，放餡對折。弧邊捏緊再剪三道淺口，勿剪進餡。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">06 最後發酵｜約 45–60 分鐘</h3>
+            <p data-card-copy="extra">在約 30°C 發至約 1.5 倍，按壓後慢慢回彈。中途預熱烤箱。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">07 刷蛋烘烤｜約 12 分鐘</h3>
+            <p data-card-copy="extra">薄刷蛋液，以一般烤箱 200°C 或熱風 180°C 烤至金黃。移上網架放涼。</p>
+          </li>
+        </ol>
+      </section>
+      <section class="story" aria-labelledby="card-story">
+        <h2 id="card-story" data-card-copy="extra">麵包小故事｜從泡芙借來的餡</h2>
+        <p data-card-copy="extra">新宿中村屋的創辦人從泡芙得到靈感，把奶餡包進甜麵包，於 1904 年推出克林姆麵包。</p>
+      </section>
+      <img class="bread-art" src="assets/japanese-cream-pan-frame.jpg" width="1536" height="1024" alt="半月手套形克林姆麵包整顆與剖半，弧邊有三道淺切口，內含淡黃色卡士達">
+      <p class="closing" data-card-copy="closing">卡士達冷透再包，封口捏緊再剪。</p>
+    </article>
+
+    <article class="context" data-teaching-context aria-labelledby="lesson-title">
+      <h2 id="lesson-title">完整教學</h2>
+      <p>本版做 6 個日式克林姆麵包（クリームパン），以柔軟的甜麵糰包入香草卡士達，整成有短切口的半月手套形。練習重點是把卡士達煮稠、冷卻定型，包餡時保持邊緣乾淨。</p>
+      <section>
+        <h3>食材備料</h3>
+        <table>
+          <thead><tr><th scope="col">用途</th><th scope="col">食材與份量</th><th scope="col">事前準備</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">卡士達</th><td>蛋黃 2 顆、細砂糖 45 克、玉米澱粉 10 克、全脂牛奶 180 mL</td><td>牛奶分次倒入蛋黃糊</td></tr>
+            <tr><th scope="row">卡士達</th><td>無鹽奶油 15 克、香草香精 ½ 小匙</td><td>離火拌入</td></tr>
+            <tr><th scope="row">甜麵糰</th><td>高筋麵粉 110 克、中筋麵粉 40 克、細砂糖 25 克、鹽 3 克、即發乾酵母 3 克</td><td>先秤量拌勻</td></tr>
+            <tr><th scope="row">甜麵糰</th><td>全脂牛奶 55 克、水 20 克、全蛋液 30 克、無鹽奶油 20 克</td><td>打散 1 顆全蛋取 30 克；奶油回溫軟化</td></tr>
+            <tr><th scope="row">表面</th><td>剩餘全蛋液、水數滴</td><td>蛋液加蓋冷藏至刷面前，再加水打勻</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h3>器具準備</h3>
+        <p>電子秤、量杯、攪拌碗、打蛋器、小鍋、刮刀、淺耐熱容器、保鮮膜與冰袋、篩網（有結塊時用）、擀麵棍、廚房剪刀、烤盤和烘焙紙、刷子、烤箱、防燙手套、冷卻網。</p>
+      </section>
+      <section>
+        <h3>七步製程與時間</h3>
+        <ol>
+          <li><strong>煮餡冷藏｜開始冒泡後續煮約 1 分鐘</strong> — 拌勻蛋黃、糖與玉米澱粉，分次加入牛奶拌滑。以中小火加熱並持續攪拌鍋底，煮到變濃、冒泡後續煮約 1 分鐘。離火加入奶油與香草，倒入淺耐熱容器，保鮮膜貼住餡面，以冰袋或冰水浴快速降溫，再冷藏至完全冷透且能舀成團。可提前一晚備餡。</li>
+          <li><strong>混合揉麵｜操作預留約 15–20 分鐘</strong> — 把微溫的牛奶與水、30 克全蛋液拌入粉類。用刮板收起黏在檯面的麵糰，反覆伸展、摺回，直到可拉出薄膜，再揉入軟化奶油，揉至表面光滑、有彈性。</li>
+          <li><strong>基礎發酵｜約 40–60 分鐘</strong> — 在約 30°C 的環境中蓋好麵糰，等體積接近兩倍。室溫較低時可延長，依體積判斷。</li>
+          <li><strong>分割鬆弛｜滾圓後 15–20 分鐘</strong> — 輕壓排氣，把麵糰均分 6 份，每份約 45–46 克，滾圓蓋好。把冷藏卡士達均分為 6 份，每份約 40 克。</li>
+          <li><strong>包餡剪口｜約 10–15 分鐘</strong> — 擀成直徑約 13–15 公分的圓片，餡放中央、避開邊緣；對折成半月，捏緊弧邊。用剪刀在封好的弧邊剪 3 道淺口，保留內側封口，避免剪進餡。</li>
+          <li><strong>最後發酵｜約 45–60 分鐘</strong> — 麵包彼此留空、蓋好，在約 30°C 處發至約 1.5 倍大。輕按後緩慢回彈即可；用一般烤箱時，發酵中途先預熱至 200°C（有風扇模式可用 180°C）。</li>
+          <li><strong>刷蛋烘烤｜約 12 分鐘</strong> — 薄刷蛋液，烤至表面金黃。出爐移到網架放涼再切。卡士達含蛋奶，未立即食用的麵包放涼後冷藏。</li>
+        </ol>
+        <p>配方與整形、發酵及烘烤條件參考下列來源。揉麵時間為操作估計，以麵糰狀態為準。<a href="https://sudachirecipes.com/cream-pan/">Sudachi｜Cream Pan</a></p>
+      </section>
+      <section>
+        <h3>麵包小故事｜從泡芙借來的餡</h3>
+        <p>據新宿中村屋記載，創辦人相馬愛藏與黑光吃過泡芙後，想到把其中的香濃奶餡包進甜麵包，取代熟悉的紅豆餡。中村屋在 1904 年推出克林姆麵包。<a href="https://www.nakamuraya.co.jp/pavilion/products/pro_005.html">新宿中村屋｜克林姆麵包的歷史</a></p>
+      </section>
+      <section>
+        <h3>外觀與插畫參考</h3>
+        <p>完整麵包是扁厚的半月形，一側是平順的摺邊，另一側的三道淺切口把圓弧分成四個指節般的小凸起。表面是光滑的金黃色。切開後，淡黃色、細滑且能保持形狀的卡士達集中在中央，外圈是淺色麵包。完整麵包與剖半並排，凸顯手套輪廓及包在裡面的卡士達。</p>
+        <p><a href="../notes/assets/japanese-cream-pan-reference.png">查看外觀參考圖｜半月手套形克林姆麵包整顆與剖半，弧邊有三道淺切口，內含淡黃色卡士達</a></p>
+        <p>外觀參考圖由 ImageGen 生成。</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

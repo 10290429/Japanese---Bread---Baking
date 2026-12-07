@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日式牛奶吐司怎麼做？</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #262525;
+      background: #eeedeb;
+      font: 1rem/1.65 system-ui, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    main { width: min(42rem, calc(100% - 1rem)); margin: 1.5rem auto; }
+    .card {
+      padding: clamp(1rem, 4vw, 2.25rem);
+      border: double 4px #8c8984;
+      background: #fff;
+      box-shadow: 0 .2rem 1.25rem #0001;
+    }
+    .card header { text-align: center; margin-bottom: 1.35rem; }
+    h1, .closing { font-family: "Songti TC", "Noto Serif TC", serif; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.55rem); line-height: 1.3; }
+    .subtitle { margin: .5rem 0 0; }
+    .prep, .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    .panel, .steps li { border: 1px solid #c3c0bb; border-radius: .8rem; padding: .75rem; }
+    .card h2 { margin: 0 0 .4rem; font-size: 1.13rem; }
+    .card h3 { margin: 0 0 .25rem; font-size: 1rem; }
+    .card section p { margin: 0; }
+    .method { margin-top: 1.1rem; }
+    .steps { margin: .5rem 0; padding: 0; list-style: none; }
+    .steps li { padding: .7rem; }
+    .steps p, .prep p, .story p { font-size: .9rem; }
+    .ingredients { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .4rem; margin: .4rem 0; padding: 0; list-style: none; font-size: .875rem; }
+    .story { margin-top: 1rem; border-block: 1px solid #c3c0bb; padding: .75rem 0; }
+    .bread-art { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: bottom; border-radius: .55rem; }
+    .closing { margin: .75rem 0 0; text-align: center; font-weight: 700; }
+    @media (max-width: 34rem) { .prep, .steps { grid-template-columns: 1fr; } }
+    .context { margin-top: 1rem; padding: clamp(1rem, 4vw, 2rem); background: #fff; }
+    .context section { margin-top: 1.75rem; }
+    .context h2 { margin: 0 0 .55rem; font-size: 1.3rem; }
+    .context h3 { margin: 1.15rem 0 .25rem; font-size: 1.05rem; }
+    .context p { margin: 0 0 .75rem; }
+    .context ul { padding-inline-start: 1.4rem; }
+    .context li + li { margin-top: .45rem; }
+    .context table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+    .context th, .context td { padding: .45rem .35rem; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; }
+    .context th:first-child { width: 26%; }
+    .context td:nth-child(2) { width: 20%; }
+    .context a { color: #344d56; }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- data-card-copy 標示圖卡原文。PNG 插圖方向：日系淡彩繪本，備料區畫粉袋與小秤，器具區畫攪拌機和吐司模。六步配揉麵盆、發酵盒、三顆麵糰、三卷入模、膨起的麵糰與烤箱小圖。底部保留整條三峰吐司和一片切片。 -->
+    <article class="card" aria-labelledby="card-title">
+      <header>
+        <h1 id="card-title" data-card-copy="title">日式牛奶吐司怎麼做？</h1>
+        <p class="subtitle" data-card-copy="subtitle">從揉麵到出爐，六步做出柔軟吐司</p>
+      </header>
+
+      <div class="prep">
+        <section class="panel" aria-labelledby="card-ingredients">
+          <h2 id="card-ingredients" data-card-copy="extra">食材備料｜一條</h2>
+          <ul class="ingredients">
+            <li data-card-copy="extra">高筋麵粉 385 克</li>
+            <li data-card-copy="extra">水 275 克</li>
+            <li data-card-copy="extra">脫脂奶粉 22 克</li>
+            <li data-card-copy="extra">細砂糖 22 克</li>
+            <li data-card-copy="extra">蜂蜜 11 克</li>
+            <li data-card-copy="extra">即發乾酵母 8 克</li>
+            <li data-card-copy="extra">鹽 8 克</li>
+            <li data-card-copy="extra">無鹽奶油 28 克</li>
+          </ul>
+          <p data-card-copy="extra">奶油切丁，另備少量抹模。</p>
+        </section>
+        <section class="panel" aria-labelledby="card-equipment">
+          <h2 id="card-equipment" data-card-copy="extra">器具準備</h2>
+          <p data-card-copy="extra">電子秤、攪拌碗、攪拌機與麵糰鉤、發酵盒、刮刀、擀麵棍、1.5 斤長方形吐司模、烤箱、防燙手套、冷卻網。</p>
+        </section>
+      </div>
+
+      <section class="method" aria-labelledby="card-method">
+        <h2 id="card-method" data-card-copy="extra">六步製程與時間</h2>
+        <ol class="steps" role="list">
+          <li>
+            <h3 data-card-copy="step">01 混合揉麵｜約 13–15 分鐘</h3>
+            <p data-card-copy="extra">混合粉類與酵母糖水，揉至光滑再加奶油，揉到可撐出透光薄膜。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">02 基礎發酵｜約 45–60 分鐘</h3>
+            <p data-card-copy="extra">整團收圓、蓋好，放在溫暖處，等體積接近兩倍。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">03 分割鬆弛｜約 15 分鐘</h3>
+            <p data-card-copy="extra">排出大氣泡，分成三份，每份約 253 克。滾圓後蓋好靜置。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">04 擀捲入模｜約 10–15 分鐘</h3>
+            <p data-card-copy="extra">擀平、內折、捲起，三卷收口朝下，排入抹油的吐司模。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">05 最後發酵｜約 60 分鐘</h3>
+            <p data-card-copy="extra">發至模具內高的 85–90%。同時預熱烤箱至 220°C。</p>
+          </li>
+          <li>
+            <h3 data-card-copy="step">06 烘烤出爐｜25–30 分鐘</h3>
+            <p data-card-copy="extra">表面薄噴水，不加蓋，以 195°C 烤至金褐。脫模放涼約 2–3 小時再切。</p>
+          </li>
+        </ol>
+        <p data-card-copy="extra">發酵快慢隨室溫而變，以體積和高度判斷。</p>
+      </section>
+
+      <section class="story" aria-labelledby="card-story">
+        <h2 id="card-story" data-card-copy="extra">麵包小故事｜吐司長成山，只差一個蓋子？</h2>
+        <p data-card-copy="extra">日式食パン加蓋烤會形成平頂，不加蓋就能向上鼓起。明治時期，山形的英式麵包在日本一些旅館逐漸流行。</p>
+      </section>
+      <img class="bread-art" src="assets/japanese-milk-bread-frame.jpg" width="1024" height="1536"
+           alt="未上色的整條三峰山形吐司與一片切片。">
+      <p class="closing" data-card-copy="closing">先讓麵糰發起來，捲好入模再發一次。</p>
+    </article>
+
+    <article class="context" data-teaching-context aria-label="日式牛奶吐司詳細教學">
+      <p>這次做一條三峰山形牛奶吐司。三份麵糰擀捲後放進同一個長方形吐司模，烤成後頂上有三個相連的圓丘，切開後內部柔軟細緻。示範採用奶粉與水的直接法配方，份量對應 1.5 斤日式吐司模。</p>
+      <section aria-labelledby="ingredients">
+        <h2 id="ingredients">食材備料</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">食材</th><th scope="col">用量</th><th scope="col">事前準備</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">高筋麵粉</th><td>385 克</td><td>秤好，另備少量作手粉</td></tr>
+            <tr><th scope="row">水</th><td>275 克</td><td>一般室溫廚房可用稍涼的水，避免攪拌後麵糰過熱</td></tr>
+            <tr><th scope="row">脫脂奶粉</th><td>22 克</td><td>與麵粉、鹽拌勻</td></tr>
+            <tr><th scope="row">細砂糖</th><td>22 克</td><td>拌入水中</td></tr>
+            <tr><th scope="row">蜂蜜</th><td>11 克</td><td>拌入水中</td></tr>
+            <tr><th scope="row">即發乾酵母</th><td>8 克</td><td>與糖水混合後即可使用</td></tr>
+            <tr><th scope="row">鹽</th><td>8 克</td><td>用電子秤秤重</td></tr>
+            <tr><th scope="row">無鹽奶油</th><td>28 克</td><td>切成小丁，等麵糰已有筋性再加；另備少量抹模</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section aria-labelledby="equipment">
+        <h2 id="equipment">器具準備</h2>
+        <ul>
+          <li><strong>秤量與揉麵</strong> — 電子秤、攪拌碗、刮刀、附麵糰鉤的桌上型攪拌機。</li>
+          <li><strong>發酵與整形</strong> — 透明且側壁較直的發酵容器、保鮮膜或乾淨微濕的布、切麵刀、擀麵棍。</li>
+          <li><strong>烘烤與冷卻</strong> — 1.5 斤長方形日式吐司模（烤山形時開蓋）、烤箱、防燙手套、冷卻網、鋸齒麵包刀。吐司模底部、四壁與角落薄抹奶油。</li>
+        </ul>
+      </section>
+      <section aria-labelledby="method">
+        <h2 id="method">六步製程與時間</h2>
+        <p>發酵時間會隨室溫與麵糰溫度改變。用時間安排何時查看，再用體積和高度判斷何時進入下一步。</p>
+        <h3>1. 混合揉麵｜機揉約 13–15 分鐘</h3>
+        <p>把糖、蜂蜜和即發酵母拌入水中。另一碗混合高筋麵粉、奶粉和鹽，倒入液體。先用低速拌約 2–3 分鐘，直到看不見乾粉；接著依攪拌機說明書建議的揉麵速度攪拌約 7 分鐘，揉到表面轉光滑。加入奶油丁，先低速拌約 2 分鐘讓奶油吸收，再揉約 2–3 分鐘並檢查筋性。取一小塊輕輕撐開，能拉出透光的薄膜而不立刻破裂，就可以停止。時間會因機型而異。</p>
+        <h3>2. 基礎發酵｜約 45–60 分鐘</h3>
+        <p>將整團麵糰收圓、放入容器並蓋好，置於溫暖處。可在容器外標記起始高度，等體積接近原本的兩倍再取出。廚房較冷時可能需要約 90 分鐘。</p>
+        <h3>3. 分割鬆弛｜滾圓後靜置 15 分鐘</h3>
+        <p>把麵糰倒到工作檯，輕壓排出明顯的大氣泡，再秤重切成三等份，每份約 253 克。把各份收口朝下滾圓，蓋住靜置 15 分鐘。若一擀開就縮回去，蓋回去多等 2–3 分鐘再試。</p>
+        <h3>4. 擀捲入模｜操作預留約 10–15 分鐘</h3>
+        <p>每次取一份，從中央向兩端擀成厚度均勻的長方形。左右各往內折，再從一端捲起，捏合收口。三份都捲好後，收口朝下，沿吐司模長邊排成一列。讓三卷的高度和鬆緊接近，烤出的圓丘會較均勻。</p>
+        <h3>5. 最後發酵｜約 60 分鐘</h3>
+        <p>把吐司模鬆鬆蓋好，置於溫暖處。等三個麵糰都鼓起，最高處約達模具內高的 85–90%，便可準備入爐。最後一段發酵時先預熱烤箱至 220°C，烤架放在能讓吐司模頂部離上方加熱管約 15–18 公分的位置。</p>
+        <h3>6. 烘烤出爐｜烤 25–30 分鐘，冷卻約 2–3 小時</h3>
+        <p>取下覆蓋物，在麵糰表面薄噴一層水。吐司模開蓋入爐，把設定溫度調至 195°C，烤約 25–30 分鐘，直到頂部呈金褐色。用防燙手套取出並脫模，讓吐司在網架上完全冷卻，再用鋸齒刀切片。</p>
+        <p>食材用量與烘烤條件採用山形版本。整形所需時間為教學備課估計。<a href="https://www.justonecookbook.com/japanese-milk-bread-shokupan/">Just One Cookbook｜Shokupan 配方與做法</a></p>
+      </section>
+      <section aria-labelledby="bread-story">
+        <h2 id="bread-story">麵包小故事｜吐司長成山，只差一個蓋子？</h2>
+        <p>在日本，「食パン」指用模具烤成、通常切片吃的吐司。蓋上模蓋烤，麵糰膨脹時受到限制，會形成平頂的「角型食パン」；開蓋烤，麵糰能向上膨起，形成「山型食パン」。山崎製パン的麵包史也記載，明治時期，山形的英式麵包在日本一些旅館逐漸受到採用，再慢慢傳開。本次把三個麵糰卷並排，用開蓋烘烤做出三峰。<a href="https://www.yamazakipan.co.jp/entertainment/pan_ency/index.html">山崎製パン｜麵包小百科</a> · <a href="https://www.yamazakipan.co.jp/stylebook/pan-history/chapter/index05.html">山崎製パン｜麵包歷史館</a></p>
+      </section>
+      <section aria-labelledby="appearance">
+        <h2 id="appearance">麵包外觀與插畫參考</h2>
+        <p>本教材示範的是用無蓋長方形吐司模烤出的三峰山形牛奶吐司。分割時把麵糰分成三份，擀捲後沿模具長向並排。烤成後，三個麵糰卷在頂部形成三座相連的小圓丘，圓丘之間留有兩道淺凹。吐司底部平坦，側面因模具而接近垂直。頂部是較深的蜜金色，側面是較淡的金黃色，外皮薄而平滑。</p>
+        <p>從短邊切下一片，可以看到上緣拱起、兩側近直、底部平坦的輪廓。切面呈乳白色，有細小而均勻的氣孔。插畫用斜前方視角畫整條吐司，旁邊靠一片切片，讓讀者同時看見三峰外形、薄皮與柔軟細緻的內部。</p>
+        <p><a href="../notes/assets/japanese-milk-bread-reference.png">查看三峰吐司與切片的外觀參考圖</a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
